@@ -1,0 +1,2 @@
+Welcome to the physics_mathematics_skills_for_game_development wiki!
+
